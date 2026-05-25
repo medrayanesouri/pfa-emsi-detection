@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+frontend/dist/
+
+# Python environment and cache
+venv/
+.venv/
+env/
+__pycache__/
+backend/__pycache__/
+*.py[cod]
+*$py.class
+
+# Large pre-trained model weights (auto-downloaded by the backend if missing)
+backend/yolov8s.pt
+
+# Temporary static uploads and processed outputs
+backend/static/input_*
+backend/static/output_*
+
+# Local scratch files & IDE configs
+.vscode/
+.idea/
+.DS_Store
+*.log
+scratch_*.py

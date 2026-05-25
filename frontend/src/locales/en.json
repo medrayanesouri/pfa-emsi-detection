@@ -1,0 +1,79 @@
+{
+  "header": {
+    "title": "Indoor Object Detection & Recognition",
+    "subtitle": "Year-End Project (PFA) — EMSI",
+    "tagline": "Real-time detection using Deep Learning (YOLOv8s)"
+  },
+  "nav": {
+    "image": "Image Detection",
+    "video": "Video Analysis",
+    "live": "Real-Time Camera"
+  },
+  "stats": {
+    "total_images": "1993 Images Dataset",
+    "classes": "5 Trained Classes",
+    "map": "mAP@50 > 80% Target",
+    "fps": "Webcam >25 FPS"
+  },
+  "image": {
+    "title": "Static Image Analysis",
+    "desc": "Drag and drop an image to instantly detect the 5 object classes.",
+    "drag_drop": "Drag & drop an image here, or click to select one",
+    "supported": "Supported formats: JPEG, PNG, WEBP (Max 10MB)",
+    "btn_detect": "Run Detection",
+    "btn_reset": "Reset",
+    "processing": "Analyzing using YOLOv8s...",
+    "original": "Original Image",
+    "annotated": "Detection Result",
+    "results_title": "Detected Objects",
+    "no_detections": "No objects detected.",
+    "conf_score": "Confidence score",
+    "time_taken": "Inference time",
+    "stats_summary": "Statistics"
+  },
+  "video": {
+    "title": "Video File Analysis",
+    "desc": "Upload a video file to apply frame-by-frame object detection with tracking and cumulative statistics.",
+    "drag_drop": "Drag & drop a video file here, or click to select one",
+    "supported": "Supported formats: MP4, AVI, MOV (Max 20MB)",
+    "btn_process": "Start Video Analysis",
+    "btn_reset": "New Video",
+    "processing": "Processing video on server (this may take a few moments)...",
+    "processed_title": "Annotated Video",
+    "stats_title": "Cumulative Video Statistics",
+    "stat_class": "Class",
+    "stat_max": "Max. Simultaneous Presence",
+    "average_latency": "Average Latency per Frame",
+    "total_frames": "Processed Frames Count",
+    "original_fps": "Capture Frequency (FPS)"
+  },
+  "live": {
+    "title": "Real-Time Camera Stream",
+    "desc": "Activate your webcam for high-frequency live object detection (highly-optimized anti-lag WebSockets).",
+    "btn_start": "Turn On Camera",
+    "btn_stop": "Turn Off Camera",
+    "select_device": "Select Camera Device:",
+    "status_active": "Stream Active",
+    "status_inactive": "Camera Off",
+    "latency": "Inference Latency:",
+    "fps_realtime": "Real-time FPS:",
+    "objects_in_scene": "Objects in Scene",
+    "instruction": "Place the physical items in front of the camera: EMSI logo, pen, backpack, cell phone."
+  },
+  "classes": {
+    "logo_emsi": "EMSI Logo",
+    "personne": "Person",
+    "stylo": "Pen",
+    "cartable": "Backpack",
+    "telephone": "Cell Phone"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success",
+    "server_status": "Server Status",
+    "server_connected": "Connected to custom model",
+    "server_fallback": "Connected (Standard Fallback YOLO)",
+    "server_disconnected": "Server Offline"
+  }
+}

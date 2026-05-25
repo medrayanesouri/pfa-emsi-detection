@@ -1,0 +1,79 @@
+{
+  "header": {
+    "title": "Détection & Reconnaissance d'Objets en Intérieur",
+    "subtitle": "Projet de Fin d'Années (PFA) — EMSI",
+    "tagline": "Détection en temps réel via Deep Learning (YOLOv8s)"
+  },
+  "nav": {
+    "image": "Détection Image",
+    "video": "Analyse Vidéo",
+    "live": "Caméra Temps Réel"
+  },
+  "stats": {
+    "total_images": "1993 Images Dataset",
+    "classes": "5 Classes Entraînées",
+    "map": "mAP@50 > 80% Cible",
+    "fps": "Caméra >25 FPS"
+  },
+  "image": {
+    "title": "Analyse d'Image Statique",
+    "desc": "Glissez-déposez une image pour détecter instantanément les 5 classes d'objets.",
+    "drag_drop": "Glissez-déposez une image ici, ou cliquez pour en sélectionner une",
+    "supported": "Formats supportés : JPEG, PNG, WEBP (Max 10Mo)",
+    "btn_detect": "Lancer la Détection",
+    "btn_reset": "Réinitialiser",
+    "processing": "Analyse en cours par YOLOv8s...",
+    "original": "Image Originale",
+    "annotated": "Résultat de Détection",
+    "results_title": "Objets Détectés",
+    "no_detections": "Aucun objet détecté.",
+    "conf_score": "Score de confiance",
+    "time_taken": "Temps d'inférence",
+    "stats_summary": "Statistiques"
+  },
+  "video": {
+    "title": "Analyse de Fichier Vidéo",
+    "desc": "Téléversez une séquence vidéo pour appliquer une détection frame par frame avec suivi et statistiques cumulatives.",
+    "drag_drop": "Glissez-déposez un fichier vidéo ici, ou cliquez pour en sélectionner un",
+    "supported": "Formats supportés : MP4, AVI, MOV (Max 20Mo)",
+    "btn_process": "Démarrer l'Analyse Vidéo",
+    "btn_reset": "Nouvelle Vidéo",
+    "processing": "Traitement de la vidéo par le serveur (ceci peut prendre quelques instants)...",
+    "processed_title": "Vidéo Annotée",
+    "stats_title": "Statistiques Cumulatives de la Vidéo",
+    "stat_class": "Classe",
+    "stat_max": "Présence Max. Simultanée",
+    "average_latency": "Latence Moyenne par Frame",
+    "total_frames": "Nombre de Frames Traitées",
+    "original_fps": "Fréquence de Capture (FPS)"
+  },
+  "live": {
+    "title": "Flux Caméra en Temps Réel",
+    "desc": "Activez votre webcam pour une détection d'objets en direct à très haute fréquence (WebSocket optimisé sans lag).",
+    "btn_start": "Activer la Caméra",
+    "btn_stop": "Désactiver la Caméra",
+    "select_device": "Sélectionner la Caméra :",
+    "status_active": "Flux Actif",
+    "status_inactive": "Caméra Éteinte",
+    "latency": "Latence Inférence :",
+    "fps_realtime": "FPS Réel :",
+    "objects_in_scene": "Objets dans la Scène",
+    "instruction": "Placez les objets physiques devant la caméra : logo EMSI, stylo, cartable, téléphone."
+  },
+  "classes": {
+    "logo_emsi": "Logo EMSI",
+    "personne": "Personne",
+    "stylo": "Stylo",
+    "cartable": "Cartable",
+    "telephone": "Téléphone"
+  },
+  "common": {
+    "loading": "Chargement...",
+    "error": "Une erreur est survenue",
+    "success": "Opération réussie",
+    "server_status": "Statut Serveur",
+    "server_connected": "Connecté au modèle",
+    "server_fallback": "Connecté (Standard Fallback YOLO)",
+    "server_disconnected": "Serveur Hors-Ligne"
+  }
+}
